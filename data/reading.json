@@ -1,4 +1,12 @@
 [
   { "title": "Currency of Nihilism", "current": true },
-  { "title": "Norwegian Wood", "author": "Haruki Murakami", "rating": 3, "takeaway": "Beautifully sad and quiet, and the writing was so fluid. I think I'm the target audience: young, overly sensitive men. People weren't lying about how Murakami writes women. A few of them are strong characters, but their motivations, and the way they act around Toru, lost me at times." }
+  { "topic": "On prisons", "title": "Golden Gulag", "author": "Ruth Wilson Gilmore", "url": "https://www.goodreads.com/book/show/111975.Golden_Gulag" },
+  { "topic": "On food", "title": "Eating Animals", "author": "Jonathan Safran Foer", "url": "https://www.goodreads.com/book/show/6604712-eating-animals" },
+  { "topic": "On politics", "title": "The Trinity of Fundamentals", "author": "Wisam Rafeedie", "url": "https://www.goodreads.com/book/show/134928864-the-trinity-of-fundamentals" },
+  { "topic": "On politics", "title": "The Wretched of the Earth", "author": "Frantz Fanon", "url": "https://www.goodreads.com/book/show/66933.The_Wretched_of_the_Earth" },
+  { "topic": "On politics", "title": "Women, Race & Class", "author": "Angela Y. Davis", "url": "https://www.goodreads.com/book/show/635635.Women_Race_Class" },
+  { "topic": "On the search for meaning?", "title": "Life of Pi", "author": "Yann Martel", "url": "https://www.goodreads.com/book/show/4214.Life_of_Pi" },
+  { "topic": "On the search for meaning?", "title": "Martyr!", "author": "Kaveh Akbar", "url": "https://www.goodreads.com/book/show/139400713-martyr" },
+  { "topic": "Sci-Fi :-)", "title": "Ender's Game", "author": "Orson Scott Card", "url": "https://www.goodreads.com/book/show/375802.Ender_s_Game" },
+  { "topic": "Sci-Fi :-)", "title": "Do Androids Dream of Electric Sheep?", "author": "Philip K. Dick", "url": "https://www.goodreads.com/book/show/36402034-do-androids-dream-of-electric-sheep" }
 ]

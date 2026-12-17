@@ -19,7 +19,8 @@
 </header>
 
 
-<div class="books" id="books"></div>
+<div class="intro">Particularly influential things I've read.</div>
+<dl class="shelves" id="books"></dl>
 <footer>
 <pre class="skyline">                     /\
                     /  \
@@ -37,17 +38,20 @@ _|____|__|____||_|_|____|_|___|/__________________\__
 </div>
 <script>
 fetch('/data/reading.json').then(r => r.json()).then(all => {
-  const books = all.filter(b => b.rating != null);
-  if (!books.length) return document.getElementById('books').innerHTML = '<p class="muted">Nothing here yet.</p>';
-  document.getElementById('books').append(...books.sort((a, b) => b.rating - a.rating).map(b => {
-    const el = document.createElement('details');
-    el.className = 'book';
-    el.innerHTML = '<summary><span><b></b> <span class="muted"></span></span><span class="rating"></span></summary><p></p>';
-    el.querySelector('.rating').textContent = b.rating + '/5';
-    el.querySelector('b').textContent = b.title;
-    el.querySelector('.muted').textContent = '— ' + b.author;
-    el.querySelector('p').textContent = b.takeaway;
-    return el;
+  const books = all.filter(b => b.topic);
+  document.getElementById('books').append(...[...new Set(books.map(b => b.topic))].map(topic => {
+    const shelf = document.createElement('div');
+    shelf.innerHTML = '<dt></dt><dd></dd>';
+    shelf.querySelector('dt').textContent = topic;
+    shelf.querySelector('dd').append(...books.filter(b => b.topic === topic).map(b => {
+      const el = document.createElement('a');
+      el.href = b.url;
+      el.innerHTML = '<span></span> <span class="muted"></span>';
+      el.querySelector('span').textContent = b.title;
+      el.querySelector('.muted').textContent = b.author;
+      return el;
+    }));
+    return shelf;
   }));
 });
 </script>

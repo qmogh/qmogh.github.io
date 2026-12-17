@@ -32,11 +32,11 @@ footer{margin-top:88px}
 .post small{font-size:14px;color:#8a8375}
 .post time{color:#8a8375;font-size:13px;font-variant-numeric:tabular-nums}
 
-.books{margin-top:20px}
-.book{border-bottom:1px solid #e5dfd2}
-.book summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;padding:12px 0}
-.book summary::-webkit-details-marker{display:none}
-.book summary:hover{opacity:.6}
-.book .rating{font-family:"IBM Plex Mono",monospace;font-size:13px;color:#8a8375;padding-top:3px}
-.book b{font-weight:600}
-.book p{color:#5f5a4f;font-size:15px;text-wrap:pretty;padding-bottom:16px}
+.shelves{margin:32px 0 0;display:grid;gap:28px;font-size:15px}
+.shelves div{display:grid;grid-template-columns:128px minmax(0,1fr);gap:4px 24px}
+.shelves dt{color:#8a8375}
+.shelves dd{margin:0;display:grid;gap:6px;justify-items:start}
+.shelves a{text-decoration:none}
+.shelves a span:first-child{margin-right:6px}
+.shelves .muted{font-size:14px;white-space:nowrap}
+@media(max-width:520px){.shelves div{grid-template-columns:1fr}}
